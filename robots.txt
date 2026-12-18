@@ -1,0 +1,3 @@
+# The HTML carries a noindex directive. Crawlers may read it.
+User-agent: *
+Allow: /
